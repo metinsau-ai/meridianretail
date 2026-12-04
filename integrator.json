@@ -1,0 +1,20 @@
+[
+  {
+    "categoryId": 60005528,
+    "merchant": "a2903cac-bd07-414b-a863-816e4a5c94d4",
+    "attributes": {
+      "merchantSku": "EFEF1-JJP30ISTMGDCQPRQ",
+      "VaryantGroupID": "VG-EFEF1-JJP30ISTMGDCQPRQ",
+      "Barcode": "8682706790007",
+      "UrunAdi": "Genel Marka",
+      "UrunAciklamasi": "Ürün Adı: Genel Marka\n\nMarka: Genel Marka\n\nRenk: Standart\n\nMateryal: Standart Malzeme\n\nÖlçü / Ebat: Belirtilmemiş\n\nGaranti Süresi: 24 Ay\n\nÜrün Açıklaması ve Özellikler: Genel Marka kaliteli malzeme ve standart kullanım özellikleriyle sunulmaktadır.\n\nKutu İçeriği: 1 Adet Ürün (Standart Fabrika Paketi)",
+      "Marka": "Genel Marka",
+      "GarantiSuresi": 24,
+      "kg": 1.0,
+      "tax_vat_rate": 20,
+      "price": 199.9,
+      "stock": 5,
+      "Image1": "https://productimages.hepsiburada.net/s/27/552/10194862145586.jpg"
+    }
+  }
+]
