@@ -1,0 +1,1444 @@
+[
+  {
+    "id": 80842015,
+    "name": "3D Baski Parcalar",
+    "path": "3D Baski Parcalar",
+    "norm_name": "3d baski parcalar",
+    "norm_path": "3d baski parcalar"
+  },
+  {
+    "id": 60004528,
+    "name": "3D Gozluk",
+    "path": "3D Gozluk",
+    "norm_name": "3d gozluk",
+    "norm_path": "3d gozluk"
+  },
+  {
+    "id": 80322000,
+    "name": "3D Kalemler",
+    "path": "3D Kalemler",
+    "norm_name": "3d kalemler",
+    "norm_path": "3d kalemler"
+  },
+  {
+    "id": 60008975,
+    "name": "3D Yazicilar",
+    "path": "3D Yazicilar",
+    "norm_name": "3d yazicilar",
+    "norm_path": "3d yazicilar"
+  },
+  {
+    "id": 60005119,
+    "name": "5G Router",
+    "path": "5G Router",
+    "norm_name": "5g router",
+    "norm_path": "5g router"
+  },
+  {
+    "id": 13007266,
+    "name": "Abajur",
+    "path": "Abajur",
+    "norm_name": "abajur",
+    "norm_path": "abajur"
+  },
+  {
+    "id": 80785004,
+    "name": "Akaryakit ve Oto Paketleri",
+    "path": "Akaryakit ve Oto Paketleri",
+    "norm_name": "akaryakit ve oto paketleri",
+    "norm_path": "akaryakit ve oto paketleri"
+  },
+  {
+    "id": 60002721,
+    "name": "Akil Oyunlari",
+    "path": "Akil Oyunlari",
+    "norm_name": "akil oyunlari",
+    "norm_path": "akil oyunlari"
+  },
+  {
+    "id": 60004670,
+    "name": "Akilli Bileklik",
+    "path": "Akilli Bileklik",
+    "norm_name": "akilli bileklik",
+    "norm_path": "akilli bileklik"
+  },
+  {
+    "id": 80747000,
+    "name": "Akilli Gozlukler",
+    "path": "Akilli Gozlukler",
+    "norm_name": "akilli gozlukler",
+    "norm_path": "akilli gozlukler"
+  },
+  {
+    "id": 60001377,
+    "name": "Akilli Kilit Elektronik Gecis Sistemleri",
+    "path": "Akilli Kilit Elektronik Gecis Sistemleri",
+    "norm_name": "akilli kilit elektronik gecis sistemleri",
+    "norm_path": "akilli kilit elektronik gecis sistemleri"
+  },
+  {
+    "id": 60005067,
+    "name": "Akilli Oyuncaklar",
+    "path": "Akilli Oyuncaklar",
+    "norm_name": "akilli oyuncaklar",
+    "norm_path": "akilli oyuncaklar"
+  },
+  {
+    "id": 60004529,
+    "name": "Akilli TV Aksesuarlari",
+    "path": "Akilli TV Aksesuarlari",
+    "norm_name": "akilli tv aksesuarlari",
+    "norm_path": "akilli tv aksesuarlari"
+  },
+  {
+    "id": 25008413,
+    "name": "Aksesuar Setleri",
+    "path": "Aksesuar Setleri",
+    "norm_name": "aksesuar setleri",
+    "norm_path": "aksesuar setleri"
+  },
+  {
+    "id": 60003708,
+    "name": "Aksesuarlar",
+    "path": "Aksesuarlar",
+    "norm_name": "aksesuarlar",
+    "norm_path": "aksesuarlar"
+  },
+  {
+    "id": 80162060,
+    "name": "Aksesuarlar 1",
+    "path": "Aksesuarlar 1",
+    "norm_name": "aksesuarlar 1",
+    "norm_path": "aksesuarlar 1"
+  },
+  {
+    "id": 60005631,
+    "name": "Aksesuarlar 2",
+    "path": "Aksesuarlar 2",
+    "norm_name": "aksesuarlar 2",
+    "norm_path": "aksesuarlar 2"
+  },
+  {
+    "id": 22018092,
+    "name": "Aksiyon Kamera",
+    "path": "Aksiyon Kamera",
+    "norm_name": "aksiyon kamera",
+    "norm_path": "aksiyon kamera"
+  },
+  {
+    "id": 80857395,
+    "name": "Aksiyon Kamera Aksesuarlari",
+    "path": "Aksiyon Kamera Aksesuarlari",
+    "norm_name": "aksiyon kamera aksesuarlari",
+    "norm_path": "aksiyon kamera aksesuarlari"
+  },
+  {
+    "id": 13003091,
+    "name": "Akulu Vidalama",
+    "path": "Akulu Vidalama",
+    "norm_name": "akulu vidalama",
+    "norm_path": "akulu vidalama"
+  },
+  {
+    "id": 20029254,
+    "name": "Alarm",
+    "path": "Alarm",
+    "norm_name": "alarm",
+    "norm_path": "alarm"
+  },
+  {
+    "id": 162051,
+    "name": "Alarm Sistemleri",
+    "path": "Alarm Sistemleri",
+    "norm_name": "alarm sistemleri",
+    "norm_path": "alarm sistemleri"
+  },
+  {
+    "id": 60002531,
+    "name": "Anahtarliklar",
+    "path": "Anahtarliklar",
+    "norm_name": "anahtarliklar",
+    "norm_path": "anahtarliklar"
+  },
+  {
+    "id": 60005201,
+    "name": "Android Telefonlar",
+    "path": "Android Telefonlar",
+    "norm_name": "android telefonlar",
+    "norm_path": "android telefonlar"
+  },
+  {
+    "id": 234329,
+    "name": "Ankastre Setler",
+    "path": "Ankastre Setler",
+    "norm_name": "ankastre setler",
+    "norm_path": "ankastre setler"
+  },
+  {
+    "id": 13006543,
+    "name": "Aplik",
+    "path": "Aplik",
+    "norm_name": "aplik",
+    "norm_path": "aplik"
+  },
+  {
+    "id": 80856004,
+    "name": "Aritma Cihazi Pompasi",
+    "path": "Aritma Cihazi Pompasi",
+    "norm_name": "aritma cihazi pompasi",
+    "norm_path": "aritma cihazi pompasi"
+  },
+  {
+    "id": 80856005,
+    "name": "Aritma Cihazi Tanki",
+    "path": "Aritma Cihazi Tanki",
+    "norm_name": "aritma cihazi tanki",
+    "norm_path": "aritma cihazi tanki"
+  },
+  {
+    "id": 80856003,
+    "name": "Aritma Muslugu",
+    "path": "Aritma Muslugu",
+    "norm_name": "aritma muslugu",
+    "norm_path": "aritma muslugu"
+  },
+  {
+    "id": 60005699,
+    "name": "Arka Canta",
+    "path": "Arka Canta",
+    "norm_name": "arka canta",
+    "norm_path": "arka canta"
+  },
+  {
+    "id": 60000220,
+    "name": "Armaturler",
+    "path": "Armaturler",
+    "norm_name": "armaturler",
+    "norm_path": "armaturler"
+  },
+  {
+    "id": 13003223,
+    "name": "Avize",
+    "path": "Avize",
+    "norm_name": "avize",
+    "norm_path": "avize"
+  },
+  {
+    "id": 80719000,
+    "name": "Aydinlatma Aksesuarlari",
+    "path": "Aydinlatma Aksesuarlari",
+    "norm_name": "aydinlatma aksesuarlari",
+    "norm_path": "aydinlatma aksesuarlari"
+  },
+  {
+    "id": 60005112,
+    "name": "Bahce Masa Ustu Aydinlatma",
+    "path": "Bahce Masa Ustu Aydinlatma",
+    "norm_name": "bahce masa ustu aydinlatma",
+    "norm_path": "bahce masa ustu aydinlatma"
+  },
+  {
+    "id": 60005123,
+    "name": "Bahce Yol Aydinlatmasi",
+    "path": "Bahce Yol Aydinlatmasi",
+    "norm_name": "bahce yol aydinlatmasi",
+    "norm_path": "bahce yol aydinlatmasi"
+  },
+  {
+    "id": 18021944,
+    "name": "Banyo Aspiratoru",
+    "path": "Banyo Aspiratoru",
+    "norm_name": "banyo aspiratoru",
+    "norm_path": "banyo aspiratoru"
+  },
+  {
+    "id": 60004591,
+    "name": "Banyo Aydinlatma",
+    "path": "Banyo Aydinlatma",
+    "norm_name": "banyo aydinlatma",
+    "norm_path": "banyo aydinlatma"
+  },
+  {
+    "id": 18021947,
+    "name": "Banyo Bataryasi",
+    "path": "Banyo Bataryasi",
+    "norm_name": "banyo bataryasi",
+    "norm_path": "banyo bataryasi"
+  },
+  {
+    "id": 457065,
+    "name": "Banyo Mobilya",
+    "path": "Banyo Mobilya",
+    "norm_name": "banyo mobilya",
+    "norm_path": "banyo mobilya"
+  },
+  {
+    "id": 60008827,
+    "name": "Batarya",
+    "path": "Batarya",
+    "norm_name": "batarya",
+    "norm_path": "batarya"
+  },
+  {
+    "id": 305668,
+    "name": "Bebek Arabasi",
+    "path": "Bebek Arabasi",
+    "norm_name": "bebek arabasi",
+    "norm_path": "bebek arabasi"
+  },
+  {
+    "id": 60002069,
+    "name": "Bebek Arabasi Aksesuarlari",
+    "path": "Bebek Arabasi Aksesuarlari",
+    "norm_name": "bebek arabasi aksesuarlari",
+    "norm_path": "bebek arabasi aksesuarlari"
+  },
+  {
+    "id": 80405003,
+    "name": "Bel Cantasi",
+    "path": "Bel Cantasi",
+    "norm_name": "bel cantasi",
+    "norm_path": "bel cantasi"
+  },
+  {
+    "id": 60005511,
+    "name": "Beyaz Esya Paketi",
+    "path": "Beyaz Esya Paketi",
+    "norm_name": "beyaz esya paketi",
+    "norm_path": "beyaz esya paketi"
+  },
+  {
+    "id": 60003776,
+    "name": "Biblo",
+    "path": "Biblo",
+    "norm_name": "biblo",
+    "norm_path": "biblo"
+  },
+  {
+    "id": 22003,
+    "name": "Blender",
+    "path": "Blender",
+    "norm_name": "blender",
+    "norm_path": "blender"
+  },
+  {
+    "id": 60004557,
+    "name": "Bluetooth Hoparlor",
+    "path": "Bluetooth Hoparlor",
+    "norm_name": "bluetooth hoparlor",
+    "norm_path": "bluetooth hoparlor"
+  },
+  {
+    "id": 319,
+    "name": "Bluetooth Urunler",
+    "path": "Bluetooth Urunler",
+    "norm_name": "bluetooth urunler",
+    "norm_path": "bluetooth urunler"
+  },
+  {
+    "id": 80162057,
+    "name": "Buhar Kazanli Utu",
+    "path": "Buhar Kazanli Utu",
+    "norm_name": "buhar kazanli utu",
+    "norm_path": "buhar kazanli utu"
+  },
+  {
+    "id": 231596,
+    "name": "Buharli Pisiriciler",
+    "path": "Buharli Pisiriciler",
+    "norm_name": "buharli pisiriciler",
+    "norm_path": "buharli pisiriciler"
+  },
+  {
+    "id": 80160034,
+    "name": "Buharli Temizleyici",
+    "path": "Buharli Temizleyici",
+    "norm_name": "buharli temizleyici",
+    "norm_path": "buharli temizleyici"
+  },
+  {
+    "id": 80162056,
+    "name": "Buharli Utu",
+    "path": "Buharli Utu",
+    "norm_name": "buharli utu",
+    "norm_path": "buharli utu"
+  },
+  {
+    "id": 22156,
+    "name": "Bulasik Makineleri",
+    "path": "Bulasik Makineleri",
+    "norm_name": "bulasik makineleri",
+    "norm_path": "bulasik makineleri"
+  },
+  {
+    "id": 80857514,
+    "name": "Cam Silme Robotu",
+    "path": "Cam Silme Robotu",
+    "norm_name": "cam silme robotu",
+    "norm_path": "cam silme robotu"
+  },
+  {
+    "id": 25008407,
+    "name": "Cocuk Kol Saatleri",
+    "path": "Cocuk Kol Saatleri",
+    "norm_name": "cocuk kol saatleri",
+    "norm_path": "cocuk kol saatleri"
+  },
+  {
+    "id": 60005008,
+    "name": "Cok Amacli Dolap",
+    "path": "Cok Amacli Dolap",
+    "norm_name": "cok amacli dolap",
+    "norm_path": "cok amacli dolap"
+  },
+  {
+    "id": 102820,
+    "name": "Coklu Depolama Unitesi NAS",
+    "path": "Coklu Depolama Unitesi NAS",
+    "norm_name": "coklu depolama unitesi nas",
+    "norm_path": "coklu depolama unitesi nas"
+  },
+  {
+    "id": 60002912,
+    "name": "Cop Kovalari",
+    "path": "Cop Kovalari",
+    "norm_name": "cop kovalari",
+    "norm_path": "cop kovalari"
+  },
+  {
+    "id": 60008837,
+    "name": "Dahili Klavye",
+    "path": "Dahili Klavye",
+    "norm_name": "dahili klavye",
+    "norm_path": "dahili klavye"
+  },
+  {
+    "id": 60006948,
+    "name": "Dekoratif Sabunlar",
+    "path": "Dekoratif Sabunlar",
+    "norm_name": "dekoratif sabunlar",
+    "norm_path": "dekoratif sabunlar"
+  },
+  {
+    "id": 13003089,
+    "name": "Dekupaj Testere",
+    "path": "Dekupaj Testere",
+    "norm_name": "dekupaj testere",
+    "norm_path": "dekupaj testere"
+  },
+  {
+    "id": 26012112,
+    "name": "Deodorant",
+    "path": "Deodorant",
+    "norm_name": "deodorant",
+    "norm_path": "deodorant"
+  },
+  {
+    "id": 33000343,
+    "name": "Diger Oyun Konsollari",
+    "path": "Diger Oyun Konsollari",
+    "norm_name": "diger oyun konsollari",
+    "norm_path": "diger oyun konsollari"
+  },
+  {
+    "id": 60002300,
+    "name": "Diger Telefon Aksesuarlari",
+    "path": "Diger Telefon Aksesuarlari",
+    "norm_name": "diger telefon aksesuarlari",
+    "norm_path": "diger telefon aksesuarlari"
+  },
+  {
+    "id": 60005204,
+    "name": "Diger Telefonlar",
+    "path": "Diger Telefonlar",
+    "norm_name": "diger telefonlar",
+    "norm_path": "diger telefonlar"
+  },
+  {
+    "id": 248,
+    "name": "Dijital Fotograf Makineleri",
+    "path": "Dijital Fotograf Makineleri",
+    "norm_name": "dijital fotograf makineleri",
+    "norm_path": "dijital fotograf makineleri"
+  },
+  {
+    "id": 80160032,
+    "name": "Dikey Supurge",
+    "path": "Dikey Supurge",
+    "norm_name": "dikey supurge",
+    "norm_path": "dikey supurge"
+  },
+  {
+    "id": 162152,
+    "name": "Dikis Makinalari",
+    "path": "Dikis Makinalari",
+    "norm_name": "dikis makinalari",
+    "norm_path": "dikis makinalari"
+  },
+  {
+    "id": 162153,
+    "name": "Dikis Makinasi Aksesuarlari",
+    "path": "Dikis Makinasi Aksesuarlari",
+    "norm_name": "dikis makinasi aksesuarlari",
+    "norm_path": "dikis makinasi aksesuarlari"
+  },
+  {
+    "id": 98,
+    "name": "Dizustu Bilgisayar Laptop",
+    "path": "Dizustu Bilgisayar Laptop",
+    "norm_name": "dizustu bilgisayar laptop",
+    "norm_path": "dizustu bilgisayar laptop"
+  },
+  {
+    "id": 80562181,
+    "name": "Dokunmatik Pos PC",
+    "path": "Dokunmatik Pos PC",
+    "norm_name": "dokunmatik pos pc",
+    "norm_path": "dokunmatik pos pc"
+  },
+  {
+    "id": 60006033,
+    "name": "Drone Multikopter",
+    "path": "Drone Multikopter",
+    "norm_name": "drone multikopter",
+    "norm_path": "drone multikopter"
+  },
+  {
+    "id": 80438115,
+    "name": "Drone Yedek Parcalari",
+    "path": "Drone Yedek Parcalari",
+    "norm_name": "drone yedek parcalari",
+    "norm_path": "drone yedek parcalari"
+  },
+  {
+    "id": 18021948,
+    "name": "Dus Bataryasi",
+    "path": "Dus Bataryasi",
+    "norm_name": "dus bataryasi",
+    "norm_path": "dus bataryasi"
+  },
+  {
+    "id": 18042736,
+    "name": "Duvar Kagitlari",
+    "path": "Duvar Kagitlari",
+    "norm_name": "duvar kagitlari",
+    "norm_path": "duvar kagitlari"
+  },
+  {
+    "id": 60007237,
+    "name": "DVR Kayit Cihazi",
+    "path": "DVR Kayit Cihazi",
+    "norm_name": "dvr kayit cihazi",
+    "norm_path": "dvr kayit cihazi"
+  },
+  {
+    "id": 80256006,
+    "name": "Ek Guvence Paketleri",
+    "path": "Ek Guvence Paketleri",
+    "norm_name": "ek guvence paketleri",
+    "norm_path": "ek guvence paketleri"
+  },
+  {
+    "id": 22009,
+    "name": "Ekmek Kizarticilar",
+    "path": "Ekmek Kizarticilar",
+    "norm_name": "ekmek kizarticilar",
+    "norm_path": "ekmek kizarticilar"
+  },
+  {
+    "id": 22276,
+    "name": "Ekmek Yapma Makinesi",
+    "path": "Ekmek Yapma Makinesi",
+    "norm_name": "ekmek yapma makinesi",
+    "norm_path": "ekmek yapma makinesi"
+  },
+  {
+    "id": 60008834,
+    "name": "Ekran LCD Panel",
+    "path": "Ekran LCD Panel",
+    "norm_name": "ekran lcd panel",
+    "norm_path": "ekran lcd panel"
+  },
+  {
+    "id": 60008826,
+    "name": "Ekran LCD Panel 1",
+    "path": "Ekran LCD Panel 1",
+    "norm_name": "ekran lcd panel 1",
+    "norm_path": "ekran lcd panel 1"
+  },
+  {
+    "id": 80545011,
+    "name": "Ekran Karti Aksesuarlari",
+    "path": "Ekran Karti Aksesuarlari",
+    "norm_name": "ekran karti aksesuarlari",
+    "norm_path": "ekran karti aksesuarlari"
+  },
+  {
+    "id": 60008836,
+    "name": "Ekran Mentesesi",
+    "path": "Ekran Mentesesi",
+    "norm_name": "ekran mentesesi",
+    "norm_path": "ekran mentesesi"
+  },
+  {
+    "id": 80856048,
+    "name": "El Sanatlari",
+    "path": "El Sanatlari",
+    "norm_name": "el sanatlari",
+    "norm_path": "el sanatlari"
+  },
+  {
+    "id": 80857587,
+    "name": "Elektrikli El Aletleri Yedek Parcalari",
+    "path": "Elektrikli El Aletleri Yedek Parcalari",
+    "norm_name": "elektrikli el aletleri yedek parcalari",
+    "norm_path": "elektrikli el aletleri yedek parcalari"
+  },
+  {
+    "id": 22013,
+    "name": "Elektrikli Izgara Barbeku",
+    "path": "Elektrikli Izgara Barbeku",
+    "norm_name": "elektrikli izgara barbeku",
+    "norm_path": "elektrikli izgara barbeku"
+  },
+  {
+    "id": 80168015,
+    "name": "Elektrikli Mutfak Aleti Yedek Parca Aksesuarlari",
+    "path": "Elektrikli Mutfak Aleti Yedek Parca Aksesuarlari",
+    "norm_name": "elektrikli mutfak aleti yedek parca aksesuarlari",
+    "norm_path": "elektrikli mutfak aleti yedek parca aksesuarlari"
+  },
+  {
+    "id": 80677058,
+    "name": "Elektronik Devre Elemanlari",
+    "path": "Elektronik Devre Elemanlari",
+    "norm_name": "elektronik devre elemanlari",
+    "norm_path": "elektronik devre elemanlari"
+  },
+  {
+    "id": 60005528,
+    "name": "Endustriyel Mutfak Gerecleri",
+    "path": "Endustriyel Mutfak Gerecleri",
+    "norm_name": "endustriyel mutfak gerecleri",
+    "norm_path": "endustriyel mutfak gerecleri"
+  },
+  {
+    "id": 60003096,
+    "name": "Endustriyel Mutfak Urunleri",
+    "path": "Endustriyel Mutfak Urunleri",
+    "norm_name": "endustriyel mutfak urunleri",
+    "norm_path": "endustriyel mutfak urunleri"
+  },
+  {
+    "id": 1123164,
+    "name": "Erkek Gunes Gozlugu",
+    "path": "Erkek Gunes Gozlugu",
+    "norm_name": "erkek gunes gozlugu",
+    "norm_path": "erkek gunes gozlugu"
+  },
+  {
+    "id": 25008404,
+    "name": "Erkek Kol Saatleri",
+    "path": "Erkek Kol Saatleri",
+    "norm_name": "erkek kol saatleri",
+    "norm_path": "erkek kol saatleri"
+  },
+  {
+    "id": 60003707,
+    "name": "Espresso Cappuccino Kahve Makineleri",
+    "path": "Espresso Cappuccino Kahve Makineleri",
+    "norm_name": "espresso cappuccino kahve makineleri",
+    "norm_path": "espresso cappuccino kahve makineleri"
+  },
+  {
+    "id": 119,
+    "name": "Ethernet Kartlar",
+    "path": "Ethernet Kartlar",
+    "norm_name": "ethernet kartlar",
+    "norm_path": "ethernet kartlar"
+  },
+  {
+    "id": 60004289,
+    "name": "Eviye",
+    "path": "Eviye",
+    "norm_name": "eviye",
+    "norm_path": "eviye"
+  },
+  {
+    "id": 60002654,
+    "name": "Fener",
+    "path": "Fener",
+    "norm_name": "fener",
+    "norm_path": "fener"
+  },
+  {
+    "id": 60006149,
+    "name": "Filmli Fotograf Makineleri",
+    "path": "Filmli Fotograf Makineleri",
+    "norm_name": "filmli fotograf makineleri",
+    "norm_path": "filmli fotograf makineleri"
+  },
+  {
+    "id": 60002915,
+    "name": "Firca ve Moplar",
+    "path": "Firca ve Moplar",
+    "norm_name": "firca ve moplar",
+    "norm_path": "firca ve moplar"
+  },
+  {
+    "id": 22016,
+    "name": "Firinlar",
+    "path": "Firinlar",
+    "norm_name": "firinlar",
+    "norm_path": "firinlar"
+  },
+  {
+    "id": 639,
+    "name": "Firewire Urunleri",
+    "path": "Firewire Urunleri",
+    "norm_name": "firewire urunleri",
+    "norm_path": "firewire urunleri"
+  },
+  {
+    "id": 60005841,
+    "name": "Fotograf Albumleri",
+    "path": "Fotograf Albumleri",
+    "norm_name": "fotograf albumleri",
+    "norm_path": "fotograf albumleri"
+  },
+  {
+    "id": 60008974,
+    "name": "Fotograf Yazicisi",
+    "path": "Fotograf Yazicisi",
+    "norm_name": "fotograf yazicisi",
+    "norm_path": "fotograf yazicisi"
+  },
+  {
+    "id": 60004743,
+    "name": "GPS Navigasyon",
+    "path": "GPS Navigasyon",
+    "norm_name": "gps navigasyon",
+    "norm_path": "gps navigasyon"
+  },
+  {
+    "id": 161837,
+    "name": "Guvenlik Kamerasi",
+    "path": "Guvenlik Kamerasi",
+    "norm_name": "guvenlik kamerasi",
+    "norm_path": "guvenlik kamerasi"
+  },
+  {
+    "id": 111161,
+    "name": "Hafiza Kartlari",
+    "path": "Hafiza Kartlari",
+    "norm_name": "hafiza kartlari",
+    "norm_path": "hafiza kartlari"
+  },
+  {
+    "id": 17793,
+    "name": "Hali Yikama Makinasi",
+    "path": "Hali Yikama Makinasi",
+    "norm_name": "hali yikama makinasi",
+    "norm_path": "hali yikama makinasi"
+  },
+  {
+    "id": 80770002,
+    "name": "Ham Madde",
+    "path": "Ham Madde",
+    "norm_name": "ham madde",
+    "norm_path": "ham madde"
+  },
+  {
+    "id": 80162058,
+    "name": "Hava Temizleme Cihazi",
+    "path": "Hava Temizleme Cihazi",
+    "norm_name": "hava temizleme cihazi",
+    "norm_path": "hava temizleme cihazi"
+  },
+  {
+    "id": 80561022,
+    "name": "Hazir Sistem",
+    "path": "Hazir Sistem",
+    "norm_name": "hazir sistem",
+    "norm_path": "hazir sistem"
+  },
+  {
+    "id": 813,
+    "name": "Hdd Kasalari",
+    "path": "Hdd Kasalari",
+    "norm_name": "hdd kasalari",
+    "norm_path": "hdd kasalari"
+  },
+  {
+    "id": 80857387,
+    "name": "Hizmetler",
+    "path": "Hizmetler",
+    "norm_name": "hizmetler",
+    "norm_path": "hizmetler"
+  },
+  {
+    "id": 60005520,
+    "name": "Ilginc Urunler",
+    "path": "Ilginc Urunler",
+    "norm_name": "ilginc urunler",
+    "norm_path": "ilginc urunler"
+  },
+  {
+    "id": 60005202,
+    "name": "iPhone iOS Telefonlar",
+    "path": "iPhone iOS Telefonlar",
+    "norm_name": "iphone ios telefonlar",
+    "norm_path": "iphone ios telefonlar"
+  },
+  {
+    "id": 2699,
+    "name": "Kablolar",
+    "path": "Kablolar",
+    "norm_name": "kablolar",
+    "norm_path": "kablolar"
+  },
+  {
+    "id": 1123163,
+    "name": "Kadin Gunes Gozlugu",
+    "path": "Kadin Gunes Gozlugu",
+    "norm_name": "kadin gunes gozlugu",
+    "norm_path": "kadin gunes gozlugu"
+  },
+  {
+    "id": 25008405,
+    "name": "Kadin Kol Saatleri",
+    "path": "Kadin Kol Saatleri",
+    "norm_name": "kadin kol saatleri",
+    "norm_path": "kadin kol saatleri"
+  },
+  {
+    "id": 237199,
+    "name": "Kahve Degirmeni Ogutuculer",
+    "path": "Kahve Degirmeni Ogutuculer",
+    "norm_name": "kahve degirmeni ogutuculer",
+    "norm_path": "kahve degirmeni ogutuculer"
+  },
+  {
+    "id": 60004624,
+    "name": "Kapsul Kahve Makineleri",
+    "path": "Kapsul Kahve Makineleri",
+    "norm_name": "kapsul kahve makineleri",
+    "norm_path": "kapsul kahve makineleri"
+  },
+  {
+    "id": 60008835,
+    "name": "Kasa Kasa Parcalari",
+    "path": "Kasa Kasa Parcalari",
+    "norm_name": "kasa kasa parcalari",
+    "norm_path": "kasa kasa parcalari"
+  },
+  {
+    "id": 80433054,
+    "name": "Kisisel Bakim Tiras Makinesi Yedek Parcalari",
+    "path": "Kisisel Bakim Tiras Makinesi Yedek Parcalari",
+    "norm_name": "kisisel bakim tiras makinesi yedek parcalari",
+    "norm_path": "kisisel bakim tiras makinesi yedek parcalari"
+  },
+  {
+    "id": 162876,
+    "name": "Kisisel Guvenlik Ekipmanlari",
+    "path": "Kisisel Guvenlik Ekipmanlari",
+    "norm_name": "kisisel guvenlik ekipmanlari",
+    "norm_path": "kisisel guvenlik ekipmanlari"
+  },
+  {
+    "id": 60006949,
+    "name": "Kisiye Ozel Dekoratif Urunler",
+    "path": "Kisiye Ozel Dekoratif Urunler",
+    "norm_name": "kisiye ozel dekoratif urunler",
+    "norm_path": "kisiye ozel dekoratif urunler"
+  },
+  {
+    "id": 516324,
+    "name": "Klasik Telefonlar",
+    "path": "Klasik Telefonlar",
+    "norm_name": "klasik telefonlar",
+    "norm_path": "klasik telefonlar"
+  },
+  {
+    "id": 112970,
+    "name": "Klavye Aksesuarlari",
+    "path": "Klavye Aksesuarlari",
+    "norm_name": "klavye aksesuarlari",
+    "norm_path": "klavye aksesuarlari"
+  },
+  {
+    "id": 18021930,
+    "name": "Klozet",
+    "path": "Klozet",
+    "norm_name": "klozet",
+    "norm_path": "klozet"
+  },
+  {
+    "id": 18021958,
+    "name": "Klozet Kapagi",
+    "path": "Klozet Kapagi",
+    "norm_name": "klozet kapagi",
+    "norm_path": "klozet kapagi"
+  },
+  {
+    "id": 60005206,
+    "name": "Koleksiyon Figur",
+    "path": "Koleksiyon Figur",
+    "norm_name": "koleksiyon figur",
+    "norm_path": "koleksiyon figur"
+  },
+  {
+    "id": 25008463,
+    "name": "Kostekli Cep Saatleri",
+    "path": "Kostekli Cep Saatleri",
+    "norm_name": "kostekli cep saatleri",
+    "norm_path": "kostekli cep saatleri"
+  },
+  {
+    "id": 153223,
+    "name": "Kurutma Makineleri",
+    "path": "Kurutma Makineleri",
+    "norm_name": "kurutma makineleri",
+    "norm_path": "kurutma makineleri"
+  },
+  {
+    "id": 10283,
+    "name": "Kutu Oyunlari",
+    "path": "Kutu Oyunlari",
+    "norm_name": "kutu oyunlari",
+    "norm_path": "kutu oyunlari"
+  },
+  {
+    "id": 60004458,
+    "name": "Lavabo",
+    "path": "Lavabo",
+    "norm_name": "lavabo",
+    "norm_path": "lavabo"
+  },
+  {
+    "id": 34,
+    "name": "Masaustu Bilgisayar",
+    "path": "Masaustu Bilgisayar",
+    "norm_name": "masaustu bilgisayar",
+    "norm_path": "masaustu bilgisayar"
+  },
+  {
+    "id": 16004,
+    "name": "Masaustu Telefonlar",
+    "path": "Masaustu Telefonlar",
+    "norm_name": "masaustu telefonlar",
+    "norm_path": "masaustu telefonlar"
+  },
+  {
+    "id": 13003095,
+    "name": "Matkap",
+    "path": "Matkap",
+    "norm_name": "matkap",
+    "norm_path": "matkap"
+  },
+  {
+    "id": 60004516,
+    "name": "Menzil Arttirici",
+    "path": "Menzil Arttirici",
+    "norm_name": "menzil arttirici",
+    "norm_path": "menzil arttirici"
+  },
+  {
+    "id": 22020,
+    "name": "Meyve Sikicilari",
+    "path": "Meyve Sikicilari",
+    "norm_name": "meyve sikicilari",
+    "norm_path": "meyve sikicilari"
+  },
+  {
+    "id": 60003253,
+    "name": "Miknatislar",
+    "path": "Miknatislar",
+    "norm_name": "miknatislar",
+    "norm_path": "miknatislar"
+  },
+  {
+    "id": 22021,
+    "name": "Mikrodalga Firinlar",
+    "path": "Mikrodalga Firinlar",
+    "norm_name": "mikrodalga firinlar",
+    "norm_path": "mikrodalga firinlar"
+  },
+  {
+    "id": 111001,
+    "name": "Mini Masaustu",
+    "path": "Mini Masaustu",
+    "norm_name": "mini masaustu",
+    "norm_path": "mini masaustu"
+  },
+  {
+    "id": 98499,
+    "name": "Monitor Aksesuarlari",
+    "path": "Monitor Aksesuarlari",
+    "norm_name": "monitor aksesuarlari",
+    "norm_path": "monitor aksesuarlari"
+  },
+  {
+    "id": 116465,
+    "name": "Monitor PC All in One",
+    "path": "Monitor PC All in One",
+    "norm_name": "monitor pc all in one",
+    "norm_path": "monitor pc all in one"
+  },
+  {
+    "id": 60005708,
+    "name": "Motosiklet ATV Cantalari",
+    "path": "Motosiklet ATV Cantalari",
+    "norm_name": "motosiklet atv cantalari",
+    "norm_path": "motosiklet atv cantalari"
+  },
+  {
+    "id": 60005692,
+    "name": "Motosiklet Lastik Tamir Urunleri",
+    "path": "Motosiklet Lastik Tamir Urunleri",
+    "norm_name": "motosiklet lastik tamir urunleri",
+    "norm_path": "motosiklet lastik tamir urunleri"
+  },
+  {
+    "id": 60005642,
+    "name": "Motosiklet Sele Pedi Airhawk",
+    "path": "Motosiklet Sele Pedi Airhawk",
+    "norm_name": "motosiklet sele pedi airhawk",
+    "norm_path": "motosiklet sele pedi airhawk"
+  },
+  {
+    "id": 52,
+    "name": "Mouse",
+    "path": "Mouse",
+    "norm_name": "mouse",
+    "norm_path": "mouse"
+  },
+  {
+    "id": 29,
+    "name": "Mouse Pad",
+    "path": "Mouse Pad",
+    "norm_name": "mouse pad",
+    "norm_path": "mouse pad"
+  },
+  {
+    "id": 9181,
+    "name": "Mp3 Player",
+    "path": "Mp3 Player",
+    "norm_name": "mp3 player",
+    "norm_path": "mp3 player"
+  },
+  {
+    "id": 18021318,
+    "name": "Mum Kokular",
+    "path": "Mum Kokular",
+    "norm_name": "mum kokular",
+    "norm_path": "mum kokular"
+  },
+  {
+    "id": 18021949,
+    "name": "Mutfak Eviye Bataryasi",
+    "path": "Mutfak Eviye Bataryasi",
+    "norm_name": "mutfak eviye bataryasi",
+    "norm_path": "mutfak eviye bataryasi"
+  },
+  {
+    "id": 80162059,
+    "name": "Nem Alma Cihazi",
+    "path": "Nem Alma Cihazi",
+    "norm_name": "nem alma cihazi",
+    "norm_path": "nem alma cihazi"
+  },
+  {
+    "id": 1204865,
+    "name": "Nitrolu Arabalar",
+    "path": "Nitrolu Arabalar",
+    "norm_name": "nitrolu arabalar",
+    "norm_path": "nitrolu arabalar"
+  },
+  {
+    "id": 60002913,
+    "name": "Oda Kokulari",
+    "path": "Oda Kokulari",
+    "norm_name": "oda kokulari",
+    "norm_path": "oda kokulari"
+  },
+  {
+    "id": 60005124,
+    "name": "Ofis Sarf Tuketim Malzemeleri",
+    "path": "Ofis Sarf Tuketim Malzemeleri",
+    "norm_name": "ofis sarf tuketim malzemeleri",
+    "norm_path": "ofis sarf tuketim malzemeleri"
+  },
+  {
+    "id": 80664020,
+    "name": "Oto Servis Ekipmanlari",
+    "path": "Oto Servis Ekipmanlari",
+    "norm_name": "oto servis ekipmanlari",
+    "norm_path": "oto servis ekipmanlari"
+  },
+  {
+    "id": 80495071,
+    "name": "Otomobil",
+    "path": "Otomobil",
+    "norm_name": "otomobil",
+    "norm_path": "otomobil"
+  },
+  {
+    "id": 60002196,
+    "name": "Pazar Arabalari",
+    "path": "Pazar Arabalari",
+    "norm_name": "pazar arabalari",
+    "norm_path": "pazar arabalari"
+  },
+  {
+    "id": 60001052,
+    "name": "Pil ve Sarj Cihazlari",
+    "path": "Pil ve Sarj Cihazlari",
+    "norm_name": "pil ve sarj cihazlari",
+    "norm_path": "pil ve sarj cihazlari"
+  },
+  {
+    "id": 18021956,
+    "name": "Pisuvar Muslugu",
+    "path": "Pisuvar Muslugu",
+    "norm_name": "pisuvar muslugu",
+    "norm_path": "pisuvar muslugu"
+  },
+  {
+    "id": 60003114,
+    "name": "Pratik Ev Gerecleri",
+    "path": "Pratik Ev Gerecleri",
+    "norm_name": "pratik ev gerecleri",
+    "norm_path": "pratik ev gerecleri"
+  },
+  {
+    "id": 1201902,
+    "name": "Puzzlelar",
+    "path": "Puzzlelar",
+    "norm_name": "puzzlelar",
+    "norm_path": "puzzlelar"
+  },
+  {
+    "id": 14003285,
+    "name": "RC Arac Ekipmanlari",
+    "path": "RC Arac Ekipmanlari",
+    "norm_name": "rc arac ekipmanlari",
+    "norm_path": "rc arac ekipmanlari"
+  },
+  {
+    "id": 60001094,
+    "name": "RC Tanklar",
+    "path": "RC Tanklar",
+    "norm_name": "rc tanklar",
+    "norm_path": "rc tanklar"
+  },
+  {
+    "id": 80160033,
+    "name": "Robot Supurge",
+    "path": "Robot Supurge",
+    "norm_name": "robot supurge",
+    "norm_path": "robot supurge"
+  },
+  {
+    "id": 22008,
+    "name": "Rondolar",
+    "path": "Rondolar",
+    "norm_name": "rondolar",
+    "norm_path": "rondolar"
+  },
+  {
+    "id": 18021371,
+    "name": "Samdan Mumluk",
+    "path": "Samdan Mumluk",
+    "norm_name": "samdan mumluk",
+    "norm_path": "samdan mumluk"
+  },
+  {
+    "id": 80805004,
+    "name": "Sanayi Makineleri",
+    "path": "Sanayi Makineleri",
+    "norm_name": "sanayi makineleri",
+    "norm_path": "sanayi makineleri"
+  },
+  {
+    "id": 159445,
+    "name": "Sarjli Supurge",
+    "path": "Sarjli Supurge",
+    "norm_name": "sarjli supurge",
+    "norm_path": "sarjli supurge"
+  },
+  {
+    "id": 13003105,
+    "name": "Sarjli Tornavida",
+    "path": "Sarjli Tornavida",
+    "norm_name": "sarjli tornavida",
+    "norm_path": "sarjli tornavida"
+  },
+  {
+    "id": 103913,
+    "name": "Ses Kayit Cihazlari",
+    "path": "Ses Kayit Cihazlari",
+    "norm_name": "ses kayit cihazlari",
+    "norm_path": "ses kayit cihazlari"
+  },
+  {
+    "id": 80448051,
+    "name": "Simulasyon Aksesuarlari",
+    "path": "Simulasyon Aksesuarlari",
+    "norm_name": "simulasyon aksesuarlari",
+    "norm_path": "simulasyon aksesuarlari"
+  },
+  {
+    "id": 80405004,
+    "name": "Sirt cantasi",
+    "path": "Sirt cantasi",
+    "norm_name": "sirt cantasi",
+    "norm_path": "sirt cantasi"
+  },
+  {
+    "id": 114814,
+    "name": "SSD Solid State Drive",
+    "path": "SSD Solid State Drive",
+    "norm_name": "ssd solid state drive",
+    "norm_path": "ssd solid state drive"
+  },
+  {
+    "id": 13003364,
+    "name": "Su Aritma Cihazi",
+    "path": "Su Aritma Cihazi",
+    "norm_name": "su aritma cihazi",
+    "norm_path": "su aritma cihazi"
+  },
+  {
+    "id": 80856002,
+    "name": "Su Aritma Filtresi",
+    "path": "Su Aritma Filtresi",
+    "norm_name": "su aritma filtresi",
+    "norm_path": "su aritma filtresi"
+  },
+  {
+    "id": 22027,
+    "name": "Su Isiticilar",
+    "path": "Su Isiticilar",
+    "norm_name": "su isiticilar",
+    "norm_path": "su isiticilar"
+  },
+  {
+    "id": 236214,
+    "name": "Su Sebili",
+    "path": "Su Sebili",
+    "norm_name": "su sebili",
+    "norm_path": "su sebili"
+  },
+  {
+    "id": 18021952,
+    "name": "Su Tasarruf Aparati",
+    "path": "Su Tasarruf Aparati",
+    "norm_name": "su tasarruf aparati",
+    "norm_path": "su tasarruf aparati"
+  },
+  {
+    "id": 80160031,
+    "name": "Sulu Supurge",
+    "path": "Sulu Supurge",
+    "norm_name": "sulu supurge",
+    "norm_path": "sulu supurge"
+  },
+  {
+    "id": 17712,
+    "name": "Supurge Aksesuarlari",
+    "path": "Supurge Aksesuarlari",
+    "norm_name": "supurge aksesuarlari",
+    "norm_path": "supurge aksesuarlari"
+  },
+  {
+    "id": 3008012,
+    "name": "Tablet",
+    "path": "Tablet",
+    "norm_name": "tablet",
+    "norm_path": "tablet"
+  },
+  {
+    "id": 111885,
+    "name": "Tasinabilir Disk Aksesuarlari",
+    "path": "Tasinabilir Disk Aksesuarlari",
+    "norm_name": "tasinabilir disk aksesuarlari",
+    "norm_path": "tasinabilir disk aksesuarlari"
+  },
+  {
+    "id": 100225,
+    "name": "Tasinabilir Disk",
+    "path": "Tasinabilir Disk",
+    "norm_name": "tasinabilir disk",
+    "norm_path": "tasinabilir disk"
+  },
+  {
+    "id": 232541,
+    "name": "Tavalar",
+    "path": "Tavalar",
+    "norm_name": "tavalar",
+    "norm_path": "tavalar"
+  },
+  {
+    "id": 60000666,
+    "name": "Tavan Vantilatoru ve Fanlar",
+    "path": "Tavan Vantilatoru ve Fanlar",
+    "norm_name": "tavan vantilatoru ve fanlar",
+    "norm_path": "tavan vantilatoru ve fanlar"
+  },
+  {
+    "id": 163192,
+    "name": "Televizyon LED Ekran",
+    "path": "Televizyon LED Ekran",
+    "norm_name": "televizyon led ekran",
+    "norm_path": "televizyon led ekran"
+  },
+  {
+    "id": 16005,
+    "name": "Telsiz Telefonlar",
+    "path": "Telsiz Telefonlar",
+    "norm_name": "telsiz telefonlar",
+    "norm_path": "telsiz telefonlar"
+  },
+  {
+    "id": 236712,
+    "name": "Termoslar",
+    "path": "Termoslar",
+    "norm_name": "termoslar",
+    "norm_path": "termoslar"
+  },
+  {
+    "id": 460269,
+    "name": "Tesisat Malzemeleri",
+    "path": "Tesisat Malzemeleri",
+    "norm_name": "tesisat malzemeleri",
+    "norm_path": "tesisat malzemeleri"
+  },
+  {
+    "id": 80160029,
+    "name": "Toz Torbali Supurge",
+    "path": "Toz Torbali Supurge",
+    "norm_name": "toz torbali supurge",
+    "norm_path": "toz torbali supurge"
+  },
+  {
+    "id": 60006398,
+    "name": "Turk Kahvesi Makineleri",
+    "path": "Turk Kahvesi Makineleri",
+    "norm_name": "turk kahvesi makineleri",
+    "norm_path": "turk kahvesi makineleri"
+  },
+  {
+    "id": 60008833,
+    "name": "Tus Takimi",
+    "path": "Tus Takimi",
+    "norm_name": "tus takimi",
+    "norm_path": "tus takimi"
+  },
+  {
+    "id": 80788007,
+    "name": "TV Montaj",
+    "path": "TV Montaj",
+    "norm_name": "tv montaj",
+    "norm_path": "tv montaj"
+  },
+  {
+    "id": 60000375,
+    "name": "Unisex Gunes Gozlugu",
+    "path": "Unisex Gunes Gozlugu",
+    "norm_name": "unisex gunes gozlugu",
+    "norm_path": "unisex gunes gozlugu"
+  },
+  {
+    "id": 25008406,
+    "name": "Unisex Kol Saatleri",
+    "path": "Unisex Kol Saatleri",
+    "norm_name": "unisex kol saatleri",
+    "norm_path": "unisex kol saatleri"
+  },
+  {
+    "id": 970,
+    "name": "Usb Bellek",
+    "path": "Usb Bellek",
+    "norm_name": "usb bellek",
+    "norm_path": "usb bellek"
+  },
+  {
+    "id": 153271,
+    "name": "Utu Masalari ve Aksesuarlari",
+    "path": "Utu Masalari ve Aksesuarlari",
+    "norm_name": "utu masalari ve aksesuarlari",
+    "norm_path": "utu masalari ve aksesuarlari"
+  },
+  {
+    "id": 155057,
+    "name": "Uydu Alicilari",
+    "path": "Uydu Alicilari",
+    "norm_name": "uydu alicilari",
+    "norm_path": "uydu alicilari"
+  },
+  {
+    "id": 157396,
+    "name": "Uzaktan Kumandalar",
+    "path": "Uzaktan Kumandalar",
+    "norm_name": "uzaktan kumandalar",
+    "norm_path": "uzaktan kumandalar"
+  },
+  {
+    "id": 17076,
+    "name": "Video Kameralar",
+    "path": "Video Kameralar",
+    "norm_name": "video kameralar",
+    "norm_path": "video kameralar"
+  },
+  {
+    "id": 103939,
+    "name": "Wireless Adaptor",
+    "path": "Wireless Adaptor",
+    "norm_name": "wireless adaptor",
+    "norm_path": "wireless adaptor"
+  },
+  {
+    "id": 60005701,
+    "name": "Yan Canta",
+    "path": "Yan Canta",
+    "norm_name": "yan canta",
+    "norm_path": "yan canta"
+  },
+  {
+    "id": 80369001,
+    "name": "Yazici Yedek Parca Aksesuarlari",
+    "path": "Yazici Yedek Parca Aksesuarlari",
+    "norm_name": "yazici yedek parca aksesuarlari",
+    "norm_path": "yazici yedek parca aksesuarlari"
+  },
+  {
+    "id": 60005020,
+    "name": "Yilbasi Agac Susleri",
+    "path": "Yilbasi Agac Susleri",
+    "norm_name": "yilbasi agac susleri",
+    "norm_path": "yilbasi agac susleri"
+  },
+  {
+    "id": 60003891,
+    "name": "Yilbasi Aydinlatma",
+    "path": "Yilbasi Aydinlatma",
+    "norm_name": "yilbasi aydinlatma",
+    "norm_path": "yilbasi aydinlatma"
+  },
+  {
+    "id": 60003929,
+    "name": "Yilbasi Dekorlari",
+    "path": "Yilbasi Dekorlari",
+    "norm_name": "yilbasi dekorlari",
+    "norm_path": "yilbasi dekorlari"
+  },
+  {
+    "id": 17003942,
+    "name": "Yumurta Pisirme Cihazlari",
+    "path": "Yumurta Pisirme Cihazlari",
+    "norm_name": "yumurta pisirme cihazlari",
+    "norm_path": "yumurta pisirme cihazlari"
+  }
+]
